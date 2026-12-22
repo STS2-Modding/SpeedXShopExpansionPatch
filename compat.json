@@ -1,0 +1,24 @@
+{
+ "mods": {
+  "SpeedX": {
+   "verified": [
+    "0.11.12-46a2f2effd"
+   ],
+   "notes": "Auto proceed leaves ShopExpansion's blitz merchant; the patch keeps the merchant screen open.",
+   "hooks": [
+    {
+     "patch": "SpeedXShopExpansionPatch",
+     "member": "AutoProceedButtonPatch.Postfix",
+     "signatures": [
+      "public static void Postfix(NProceedButton __instance)"
+     ]
+    }
+   ]
+  },
+  "ShopExpansion": {
+   "verified": [],
+   "hooks": [],
+   "notes": ""
+  }
+ }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "SpeedXShopExpansionPatch",
+  "name": "[Patch] SpeedX + ShopExpansion: keep the merchant open",
+  "author": "LoserCorgi",
+  "description": "Keeps SpeedX's auto proceed from leaving merchant screens.",
+  "version": "1.0.0",
+  "has_pck": false,
+  "has_dll": true,
+  "affects_gameplay": false,
+  "dependencies": [
+    {
+      "id": "SpeedX"
+    }
+  ]
+}
